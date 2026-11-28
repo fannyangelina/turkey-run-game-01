@@ -1,0 +1,37 @@
+/* style.css — one job: center the canvas on a warm autumn page. */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #2b1a05;
+  min-height: 100%;
+}
+
+#wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+#game {
+  width: min(1280px, 96vw);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #79bd4e;
+  border: 6px solid #7a4a1f;
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+  display: block;
+}
+
+#hint {
+  color: #f5e6c8;
+  font: 15px Georgia, serif;
+  margin: 10px 0 0;
+  text-align: center;
+}
